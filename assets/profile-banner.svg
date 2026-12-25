@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" fill="none">
+  <defs>
+    <linearGradient id="background" x1="80" y1="20" x2="1320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1A"/>
+      <stop offset=".48" stop-color="#111936"/>
+      <stop offset="1" stop-color="#0A1021"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset=".52" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1120 90) rotate(135) scale(390)">
+      <stop stop-color="#38BDF8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1400" height="360" rx="28" fill="url(#glow)"/>
+  <circle cx="1240" cy="58" r="180" stroke="#67E8F9" stroke-opacity=".08" stroke-width="2"/>
+  <circle cx="1240" cy="58" r="118" stroke="#A78BFA" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M118 294H1282" stroke="#CBD5E1" stroke-opacity=".08"/>
+  <g opacity=".9">
+    <circle cx="1092" cy="188" r="62" fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
+    <circle cx="1092" cy="188" r="42" stroke="#22D3EE" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M1092 146V230M1050 188H1134" stroke="#67E8F9" stroke-opacity=".38"/>
+    <circle cx="1092" cy="188" r="9" fill="#67E8F9"/>
+  </g>
+  <text x="82" y="92" fill="#67E8F9" font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="4">GEO MANUEL G  /  SOFTWARE ENGINEER</text>
+  <text x="82" y="168" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="58" font-weight="800">Build systems.</text>
+  <text x="82" y="229" fill="url(#accent)" font-family="Arial, sans-serif" font-size="58" font-weight="800">Shape ideas into software.</text>
+  <text x="82" y="278" fill="#AAB4CC" font-family="Arial, sans-serif" font-size="20">Backend engineering  ·  AI systems  ·  Distributed applications</text>
+</svg>
